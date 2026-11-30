@@ -67,7 +67,8 @@ namespace APIVerve.API.SWIFTCodeLookup
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "swift", new ValidationRule { Type = "string", Required = true } }
+            { "swift", new ValidationRule { Type = "string", Required = true } },
+            { "country", new ValidationRule { Type = "string", Required = false, MaxLength = 60 } }
         };
 
         /// <summary>Format validation patterns</summary>

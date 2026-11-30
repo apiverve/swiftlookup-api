@@ -15,5 +15,11 @@ namespace APIVerve.API.SWIFTCodeLookup
         /// </summary>
         [JsonProperty("swift")]
         public string Swift { get; set; }
+
+        /// <summary>
+        /// Optional. Keep only codes in this country: an ISO two-letter code (US) or the country name (United States)
+        /// </summary>
+        [JsonProperty("country")]
+        public string Country { get; set; }
     }
 }
