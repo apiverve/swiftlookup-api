@@ -43,7 +43,10 @@ from apiverve_swiftcodelookup.apiClient import SwiftlookupAPIClient
 # Initialize the client with your APIVerve API key
 api = SwiftlookupAPIClient("[YOUR_API_KEY]")
 
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 
 try:
     # Make the API call
@@ -81,7 +84,10 @@ Using the API client, you can perform requests to the API.
 ###### Define Query
 
 ```python
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 ```
 
 ###### Simple Request
@@ -142,7 +148,10 @@ from apiverve_swiftcodelookup.apiClient import SwiftlookupAPIClient, Swiftlookup
 
 api = SwiftlookupAPIClient("[YOUR_API_KEY]")
 
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 
 try:
     result = api.execute(query)
@@ -163,7 +172,10 @@ from apiverve_swiftcodelookup.apiClient import SwiftlookupAPIClient, Swiftlookup
 
 api = SwiftlookupAPIClient("[YOUR_API_KEY]")
 
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 
 try:
     result = api.execute(query)
@@ -197,7 +209,10 @@ The client supports the context manager protocol for automatic resource cleanup:
 ```python
 from apiverve_swiftcodelookup.apiClient import SwiftlookupAPIClient, SwiftlookupAPIClientError
 
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 
 # Using context manager ensures proper cleanup
 with SwiftlookupAPIClient("[YOUR_API_KEY]") as api:
@@ -223,7 +238,10 @@ from apiverve_swiftcodelookup.apiClient import SwiftlookupAPIClient
 # Enable debug mode
 api = SwiftlookupAPIClient("[YOUR_API_KEY]", debug=True)
 
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 
 # Debug information will be printed to console
 result = api.execute(query)
@@ -238,7 +256,10 @@ from apiverve_swiftcodelookup.apiClient import SwiftlookupAPIClient
 
 api = SwiftlookupAPIClient("[YOUR_API_KEY]")
 
-query = { "swift": "CHASUS33ARP" }
+query = {
+    "swift": "CHASUS33ARP",
+    "country": "US"
+}
 
 try:
     result = api.execute(query)

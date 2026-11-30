@@ -24,7 +24,8 @@ class ValidationError(SwiftlookupAPIClientError):
 class SwiftlookupAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "swift": {"type": "string", "required": True}
+        "swift": {"type": "string", "required": True},
+        "country": {"type": "string", "required": False, "maxLength": 60}
     }
 
     # Format validation patterns
