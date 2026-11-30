@@ -27,7 +27,10 @@ use APIVerve\Swiftlookup\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['swift' => 'CHASUS33ARP']);
+$response = $client->execute([
+    'swift' => 'CHASUS33ARP',
+    'country' => 'US'
+]);
 
 // Print the response
 print_r($response);
@@ -42,7 +45,7 @@ use APIVerve\Swiftlookup\Exceptions\APIException;
 use APIVerve\Swiftlookup\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['swift' => 'CHASUS33ARP']);
+    $response = $client->execute(['swift' => 'CHASUS33ARP', 'country' => 'US']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());

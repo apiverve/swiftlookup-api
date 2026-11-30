@@ -15,7 +15,7 @@ use APIVerve\Swiftlookup\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['swift' => 'CHASUS33ARP']);
+ * $response = $client->execute(['swift' => 'CHASUS33ARP', 'country' => 'US']);
  * print_r($response);
  * ```
  *
@@ -34,7 +34,8 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'swift' => ['type' => 'string', 'required' => true]
+        'swift' => ['type' => 'string', 'required' => true],
+        'country' => ['type' => 'string', 'required' => false, 'maxLength' => 60]
     ];
 
     /**
