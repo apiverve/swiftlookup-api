@@ -15,7 +15,8 @@ const api = new swiftlookupAPI({
 
 // Example query
 var query = {
-  swift: "CHASUS33ARP"
+  swift: "CHASUS33ARP",
+  country: "US"
 };
 
 // Make the API request using callback

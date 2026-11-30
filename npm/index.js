@@ -30,7 +30,7 @@ class swiftlookupWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/swiftlookup';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"swift":{"type":"string","required":true}};
+        this.validationRules = {"swift":{"type":"string","required":true},"country":{"type":"string","required":false,"maxLength":60}};
     }
 
     /**
