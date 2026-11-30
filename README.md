@@ -31,7 +31,8 @@ The SWIFT Code Lookup API provides a simple, reliable way to integrate swift cod
 async function callSWIFTCodeLookupAPI() {
     try {
         const params = new URLSearchParams({
-            swift: 'CHASUS33ARP'
+            swift: 'CHASUS33ARP',
+            country: 'US'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/swiftlookup?${params}`, {
@@ -54,7 +55,7 @@ callSWIFTCodeLookupAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/swiftlookup?swift=CHASUS33ARP" \
+curl -X GET "https://api.apiverve.com/v1/swiftlookup?swift=CHASUS33ARP&country=US" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 

@@ -32,6 +32,15 @@ paths:
             The SWIFT code to lookup information about. A partial code of at
             least 4 characters matches every code it prefixes
           example: CHASUS33ARP
+        - name: country
+          in: query
+          schema:
+            type: string
+          required: false
+          description: >-
+            Optional. Keep only codes in this country: an ISO two-letter code
+            (US) or the country name (United States)
+          example: US
       responses:
         '200':
           description: Successful Response

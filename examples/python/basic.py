@@ -18,7 +18,7 @@ def call_swiftlookup_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;swift&#x27;: &#x27;CHASUS33ARP&#x27;}
+        params &#x3D; {&#x27;swift&#x27;: &#x27;CHASUS33ARP&#x27;, &#x27;country&#x27;: &#x27;US&#x27;}
 
         headers = {
             'x-api-key': API_KEY

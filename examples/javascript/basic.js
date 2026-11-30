@@ -15,7 +15,8 @@ async function callSWIFTCodeLookupAPI() {
   try {
     // Query parameters
     const params &#x3D; new URLSearchParams({
-            swift: &#x27;CHASUS33ARP&#x27;
+            swift: &#x27;CHASUS33ARP&#x27;,
+            country: &#x27;US&#x27;
         });
 
     const response = await fetch(`${API_URL}?${params}`, {
