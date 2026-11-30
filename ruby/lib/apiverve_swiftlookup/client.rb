@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Swiftlookup::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ swift: "CHASUS33ARP" })
+    #   response = client.execute({ swift: "CHASUS33ARP", country: "US" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/swiftlookup?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'swift' => { type: 'string', required: true } }
+      VALIDATION_RULES = { 'swift' => { type: 'string', required: true }, 'country' => { type: 'string', required: false, max_length: 60 } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {

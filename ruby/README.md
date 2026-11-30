@@ -35,7 +35,10 @@ require 'apiverve_swiftlookup'
 client = APIVerve::Swiftlookup::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
-response = client.execute({ swift: "CHASUS33ARP" })
+response = client.execute({
+  swift: "CHASUS33ARP",
+  country: "US"
+})
 
 # Print the response
 puts response
@@ -46,7 +49,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ swift: "CHASUS33ARP" })
+  response = client.execute({ swift: "CHASUS33ARP", country: "US" })
   puts response["data"]
 rescue APIVerve::Swiftlookup::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
