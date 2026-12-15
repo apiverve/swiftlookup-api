@@ -77,6 +77,7 @@ client = APIVerve::Swiftlookup::Client.new(
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "banks": [
       {
         "bank": "JPMORGAN CHASE BANK, N.A.",
@@ -97,7 +98,10 @@ client = APIVerve::Swiftlookup::Client.new(
           "bic11": "CHASUS33ARP",
           "is_primary_office": false,
           "is_test_bic": false
-        }
+        },
+        "address": null,
+        "postal_code": null,
+        "formerName": null
       }
     ]
   }
