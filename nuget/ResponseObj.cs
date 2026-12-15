@@ -35,6 +35,9 @@ namespace APIVerve.API.SWIFTCodeLookup
         [JsonProperty("count")]
         public long? Count { get; set; }
 
+        [JsonProperty("totalMatches")]
+        public long? TotalMatches { get; set; }
+
         [JsonProperty("banks")]
         public Bank[] Banks { get; set; }
     }
@@ -70,6 +73,15 @@ namespace APIVerve.API.SWIFTCodeLookup
 
         [JsonProperty("bic_details")]
         public BicDetails BicDetails { get; set; }
+
+        [JsonProperty("address")]
+        public object Address { get; set; }
+
+        [JsonProperty("postal_code")]
+        public object PostalCode { get; set; }
+
+        [JsonProperty("formerName")]
+        public object FormerName { get; set; }
     }
 
     public partial class BicDetails

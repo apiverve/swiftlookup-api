@@ -376,6 +376,7 @@ using (var apiClient = new SWIFTCodeLookupAPIClient("[YOUR_API_KEY]"))
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "banks": [
       {
         "bank": "JPMORGAN CHASE BANK, N.A.",
@@ -396,7 +397,10 @@ using (var apiClient = new SWIFTCodeLookupAPIClient("[YOUR_API_KEY]"))
           "bic11": "CHASUS33ARP",
           "is_primary_office": false,
           "is_test_bic": false
-        }
+        },
+        "address": null,
+        "postal_code": null,
+        "formerName": null
       }
     ]
   }
