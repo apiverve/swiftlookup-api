@@ -108,6 +108,7 @@ print(result)
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "banks": [
       {
         "bank": "JPMORGAN CHASE BANK, N.A.",
@@ -128,7 +129,10 @@ print(result)
           "bic11": "CHASUS33ARP",
           "is_primary_office": false,
           "is_test_bic": false
-        }
+        },
+        "address": null,
+        "postal_code": null,
+        "formerName": null
       }
     ]
   }
