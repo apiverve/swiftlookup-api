@@ -213,6 +213,7 @@ A real response from the SWIFT Code Lookup API:
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "banks": [
       {
         "bank": "JPMORGAN CHASE BANK, N.A.",
@@ -233,7 +234,10 @@ A real response from the SWIFT Code Lookup API:
           "bic11": "CHASUS33ARP",
           "is_primary_office": false,
           "is_test_bic": false
-        }
+        },
+        "address": null,
+        "postal_code": null,
+        "formerName": null
       }
     ]
   }
