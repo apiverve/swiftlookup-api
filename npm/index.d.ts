@@ -25,8 +25,9 @@ declare module '@apiverve/swiftlookup' {
 
 
   interface SWIFTCodeLookupData {
-      count: number | null;
-      banks: Bank[];
+      count:        number | null;
+      totalMatches: number | null;
+      banks:        Bank[];
   }
   
   interface Bank {
@@ -40,6 +41,9 @@ declare module '@apiverve/swiftlookup' {
       isEea:       boolean | null;
       isSepa:      boolean | null;
       bicDetails:  BicDetails;
+      address:     null;
+      postalCode:  null;
+      formerName:  null;
   }
   
   interface BicDetails {
