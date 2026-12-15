@@ -57,15 +57,18 @@ class PremiumInfo {
 
 class SwiftlookupData {
   num? count;
+  num? totalMatches;
   List<SwiftlookupDataBanksItem>? banks;
 
   SwiftlookupData({
     this.count,
+    this.totalMatches,
     this.banks,
   });
 
   factory SwiftlookupData.fromJson(Map<String, dynamic> json) => SwiftlookupData(
       count: json['count'],
+      totalMatches: json['totalMatches'],
       banks: (json['banks'] as List?)?.map((e) => SwiftlookupDataBanksItem.fromJson(e)).toList(),
     );
 }
@@ -81,6 +84,9 @@ class SwiftlookupDataBanksItem {
   bool? isEea;
   bool? isSepa;
   SwiftlookupDataBanksItemBicDetails? bicDetails;
+  dynamic address;
+  dynamic postalCode;
+  dynamic formerName;
 
   SwiftlookupDataBanksItem({
     this.bank,
@@ -93,6 +99,9 @@ class SwiftlookupDataBanksItem {
     this.isEea,
     this.isSepa,
     this.bicDetails,
+    this.address,
+    this.postalCode,
+    this.formerName,
   });
 
   factory SwiftlookupDataBanksItem.fromJson(Map<String, dynamic> json) => SwiftlookupDataBanksItem(
@@ -106,6 +115,9 @@ class SwiftlookupDataBanksItem {
       isEea: json['is_eea'],
       isSepa: json['is_sepa'],
       bicDetails: json['bic_details'] != null ? SwiftlookupDataBanksItemBicDetails.fromJson(json['bic_details']) : null,
+      address: json['address'],
+      postalCode: json['postal_code'],
+      formerName: json['formerName'],
     );
 }
 
